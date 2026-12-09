@@ -31,7 +31,6 @@ Name: Srishti Suman Gupta | BTech CSE '29
 Interests:
   - Artificial Intelligence
   - Data Structures & Algorithms
-  - Cybersecurity
   - Web Development
   - Software Engineering
   - Open Source
