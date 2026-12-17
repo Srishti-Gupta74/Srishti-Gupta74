@@ -4,10 +4,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Srishti%20Suman%20Gupta&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Cybersecurity%20Enthusiast%20%7C%20Tech%20Explorer&descSize=16&descAlignY=55&descColor=C084FC" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Srishti%20Suman%20Gupta&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Tech%20Explorer&descSize=16&descAlignY=55&descColor=C084FC" width="100%" alt="Header"/>
 
 <!-- Animated Typing Subheader -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=%E2%9C%A8+Passionate+about+AI;%F0%9F%A7%A9+Learning+Data+Structures+%26+Algorithms;%F0%9F%94%90+Cybersecurity+Enthusiast;%F0%9F%8C%90+Practicing+Web+Development;%F0%9F%8C%B1+Exploring+Open+Source" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=%E2%9C%A8+Passionate+about+AI;%F0%9F%A7%A9+Learning+Data+Structures+%26+Algorithms;%F0%9F%9A%80+Full-Stack+Developer;%F0%9F%8C%90+Practicing+Web+Development;%F0%9F%8C%B1+Exploring+Open+Source" alt="Typing SVG" /></a>
 
 </div>
 
@@ -30,6 +30,7 @@
 Name: Srishti Suman Gupta | BTech CSE '29
 Interests:
   - Artificial Intelligence
+  - Full-Stack Development
   - Data Structures & Algorithms
   - Web Development
   - Software Engineering
@@ -117,7 +118,7 @@ Interests:
 
 <img src="https://img.shields.io/badge/🧠_Artificial_Intelligence-C084FC?style=for-the-badge" alt="AI"/> &nbsp;
 <img src="https://img.shields.io/badge/🧩_Data_Structures_&_Algorithms-818CF8?style=for-the-badge" alt="DSA"/> &nbsp;
-<img src="https://img.shields.io/badge/🔐_Cybersecurity-F472B6?style=for-the-badge" alt="Cybersecurity"/> &nbsp;
+<img src="https://img.shields.io/badge/🚀_Full--Stack_Development-F472B6?style=for-the-badge" alt="Full-Stack Development"/> &nbsp;
 <img src="https://img.shields.io/badge/🌐_Web_Development-A78BFA?style=for-the-badge" alt="Web Dev"/> &nbsp;
 <img src="https://img.shields.io/badge/🏗️_Software_Engineering-6366F1?style=for-the-badge" alt="Software Engineering"/> &nbsp;
 <img src="https://img.shields.io/badge/🌱_Open_Source-4ADE80?style=for-the-badge" alt="Open Source"/>
