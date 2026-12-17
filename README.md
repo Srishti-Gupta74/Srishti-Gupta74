@@ -55,7 +55,7 @@ Interests:
 <table>
 <tr>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="65" height="65"/>
 <br><b>Python</b>
 </td>
 <td align="center" width="96">
@@ -67,7 +67,7 @@ Interests:
 <br><b>Java</b>
 </td>
 <td align="center" width="96">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="65" height="65"/>
 <br><b>JavaScript</b>
 </td>
 <td align="center" width="96">
