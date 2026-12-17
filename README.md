@@ -4,10 +4,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Srishti%20Suman%20Gupta&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Tech%20Explorer&descSize=16&descAlignY=55&descColor=C084FC" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=200&section=header&text=Srishti%20Suman%20Gupta&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Generative%20AI%20Builder%20%7C%20Tech%20Explorer&descSize=16&descAlignY=55&descColor=C084FC" width="100%" alt="Header"/>
 
 <!-- Animated Typing Subheader -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=%E2%9C%A8+Passionate+about+AI;%F0%9F%A7%A9+Learning+Data+Structures+%26+Algorithms;%F0%9F%9A%80+Full-Stack+Developer;%F0%9F%8C%90+Practicing+Web+Development;%F0%9F%8C%B1+Exploring+Open+Source" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=%E2%9C%A8+Generative+AI+Development;%F0%9F%9A%80+Full-Stack+Developer;%F0%9F%8C%90+React%2C+Next.js+%26+Three.js;%F0%9F%A7%A9+Data+Structures+%26+Algorithms;%F0%9F%8C%B1+Exploring+Open+Source" alt="Typing SVG" /></a>
 
 </div>
 
@@ -28,12 +28,12 @@
 
 ```yaml
 Name: Srishti Suman Gupta | BTech CSE '29
-Interests:
-  - Artificial Intelligence
-  - Full-Stack Development
+Focus:
+  - Full-Stack Development & REST APIs
+  - Generative AI Development & Prompt Engineering
+  - Interactive 3D Web (Three.js / R3F)
+  - Relational Databases (MySQL / RDBMS, Supabase, Firebase)
   - Data Structures & Algorithms
-  - Web Development
-  - Software Engineering
   - Open Source
 ```
 
@@ -59,12 +59,12 @@ Interests:
 <br><b>Python</b>
 </td>
 <td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="65" height="65"/>
-<br><b>C</b>
-</td>
-<td align="center" width="96">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="65" height="65"/>
 <br><b>Java</b>
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="65" height="65"/>
+<br><b>C</b>
 </td>
 <td align="center" width="96">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="65" height="65"/>
@@ -81,13 +81,23 @@ Interests:
 <br><b>CSS3</b>
 </td>
 <td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="65" height="65"/>
-<br><b>Git</b>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="65" height="65"/>
+<br><b>React</b>
 </td>
 <td align="center" width="96">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="65" height="65"/>
-<br><b>Linux</b>
+<img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="65" height="65"/>
+<br><b>Next.js</b>
 </td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" width="65" height="65"/>
+<br><b>Three.js</b>
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="65" height="65"/>
+<br><b>MySQL</b>
+</td>
+</tr>
+<tr>
 <td align="center" width="96">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="65" height="65"/>
 <br><b>Firebase</b>
@@ -95,6 +105,18 @@ Interests:
 <td align="center" width="96">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" width="65" height="65"/>
 <br><b>Supabase</b>
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="65" height="65"/>
+<br><b>Git</b>
+</td>
+<td align="center" width="96">
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="65" height="65"/>
+<br><b>GitHub</b>
+</td>
+<td align="center" width="96">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="65" height="65"/>
+<br><b>Linux</b>
 </td>
 </tr>
 </table>
@@ -116,10 +138,12 @@ Interests:
 
 <br/>
 
-<img src="https://img.shields.io/badge/🧠_Artificial_Intelligence-C084FC?style=for-the-badge" alt="AI"/> &nbsp;
-<img src="https://img.shields.io/badge/🧩_Data_Structures_&_Algorithms-818CF8?style=for-the-badge" alt="DSA"/> &nbsp;
+<img src="https://img.shields.io/badge/🧠_Generative_AI_Development-C084FC?style=for-the-badge" alt="Generative AI Development"/> &nbsp;
+<img src="https://img.shields.io/badge/✍️_Prompt_Engineering-A78BFA?style=for-the-badge" alt="Prompt Engineering"/> &nbsp;
+<img src="https://img.shields.io/badge/🎨_AI_Image_Generation-EC4899?style=for-the-badge" alt="AI Image Generation"/> &nbsp;
 <img src="https://img.shields.io/badge/🚀_Full--Stack_Development-F472B6?style=for-the-badge" alt="Full-Stack Development"/> &nbsp;
-<img src="https://img.shields.io/badge/🌐_Web_Development-A78BFA?style=for-the-badge" alt="Web Dev"/> &nbsp;
+<img src="https://img.shields.io/badge/🔌_REST_APIs_&_RDBMS-38BDF8?style=for-the-badge" alt="REST APIs & RDBMS"/> &nbsp;
+<img src="https://img.shields.io/badge/🧩_Data_Structures_&_Algorithms-818CF8?style=for-the-badge" alt="DSA"/> &nbsp;
 <img src="https://img.shields.io/badge/🏗️_Software_Engineering-6366F1?style=for-the-badge" alt="Software Engineering"/> &nbsp;
 <img src="https://img.shields.io/badge/🌱_Open_Source-4ADE80?style=for-the-badge" alt="Open Source"/>
 
